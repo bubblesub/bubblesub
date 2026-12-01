@@ -1,5 +1,5 @@
 # bubblesub - ASS subtitle editor
-# Copyright (C) 2018 Marcin Kurczewski
+# Copyright (C) 2018 Laura Kurczewska
 #
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -48,4 +48,4 @@ def test_preamble(path: Path) -> None:
 
     assert preamble_body in source
     assert "# bubblesub - ASS subtitle editor\n" in source
-    assert "# Copyright (C) 2018 Marcin Kurczewski\n" in source
+    assert "# Copyright (C) 2018 Laura Kurczewska\n" in source
