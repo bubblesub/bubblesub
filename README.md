@@ -11,6 +11,10 @@
     </a>
 </p>
 
+> **bubblesub is no longer maintained.** It lives on as
+> [moosub](https://github.com/rr-/moosub), a rewrite in Rust. This
+> repository is archived and kept for reference.
+
 
 ## Features
 
@@ -77,19 +81,19 @@ plugin](docs/example_plugin.py))
 
 ## Questions
 
-1. I want to report a bug.
+1. I want to report a bug, or I want a feature.
 
-    Please use GitHub issues.
+    bubblesub is archived, so please take it to
+    [moosub](https://github.com/rr-/moosub) instead.
 
-2. I want a feature.
+2. Can I still use it?
 
-    Chances are I'm too busy to work on features I don't personally need,
-    so pull requests are strongly encouraged.
+    Yes, as it is. It won't get fixes.
 
 3. Why not aegisub?
 
-    Because it doesn't cover my needs, it's too convoluted and its development
-    is too slow.
+    Aegisub is a great editor; I just wanted one I could drive entirely
+    from the keyboard and extend in Python.
 
 4. Windows builds?
 
